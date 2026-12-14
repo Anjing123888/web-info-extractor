@@ -1,4 +1,3 @@
-
 """Core functionality for extracting information from web pages."""
 
 from dataclasses import dataclass
